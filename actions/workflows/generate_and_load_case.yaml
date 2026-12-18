@@ -31,7 +31,7 @@ tasks:
         publish:
           - igene_panels: <% result().first().result.body.Panels or [] %>
           - case_name: <% switch(ctx().pipeline = "genomic-medicine-sweden/Twist_Solid" =>
-              result().first().result.body.get(ProcessedSampleID) or result().first().result.body.SampleID + '_' + result().first().result.body.ExternalRID,
+              result().first().result.body.SampleID + '_' + result().first().result.body.ExternalRID,
               true => result().first().result.body.get(ProcessedSampleID) or result().first().result.body.ParentSampleID) %>
           - sample_info: <% dict(zip(ctx().sample_ids, result().select($.result.body))) %>
         do: get_sample_files
