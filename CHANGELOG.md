@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.6.2](https://github.com/gmc-norr/st2-scout/compare/v2.6.1...v2.6.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* use pseq for twist solid case name ([#52](https://github.com/gmc-norr/st2-scout/issues/52)) ([3d5c48c](https://github.com/gmc-norr/st2-scout/commit/3d5c48ccfc4f1426fa1585d1b2150670daf98e6c))
+
 ## [2.6.1](https://github.com/gmc-norr/st2-scout/compare/v2.6.0...v2.6.1) (2026-12-21)
 
 
