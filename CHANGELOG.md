@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.6.1](https://github.com/gmc-norr/st2-scout/compare/v2.6.0...v2.6.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* case names for Twist Solid ([#50](https://github.com/gmc-norr/st2-scout/issues/50)) ([094ba8a](https://github.com/gmc-norr/st2-scout/commit/094ba8a36906ac10a7e4450a7f07cef1e4c2ea02))
+
 ## [2.6.0](https://github.com/gmc-norr/st2-scout/compare/v2.5.0...v2.6.0) (2026-11-27)
 
 
